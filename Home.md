@@ -1,4 +1,4 @@
-## V0.0.2
+## V0.0.2（Recommend）
 
 Add about a dynamic menu
 
@@ -9,7 +9,7 @@ Add about a dynamic menu
 
 [Download](https://github.com/flyfei/CustomMenu/archive/V0.0.2.zip)
 
-# V0.0.1
+## V0.0.1
 
 Implements sliding around, about the menu display
 
