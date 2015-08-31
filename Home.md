@@ -7,7 +7,7 @@
 
 [Download](https://github.com/flyfei/CustomMenu/archive/V0.0.3.zip)
 
-## V0.0.2（Recommend）
+## V0.0.2
 
 **Update content**
 Add about a dynamic menu
