@@ -1,3 +1,11 @@
+## V0.0.4
+
+**Update content**
+
+* Repair polling refresh view bug
+
+[Download](https://github.com/flyfei/CustomMenu/archive/V0.0.4.zip)
+
 ## V0.0.3
 
 **Update content**
